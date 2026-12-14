@@ -2,7 +2,6 @@ package fr.icy.shared.logging.gui;
 
 import com.formdev.flatlaf.fonts.jetbrains_mono.FlatJetBrainsMonoFont;
 import fr.icy.shared.logging.AnsiColor;
-import fr.icy.shared.logging.LogUtil;
 import org.jetbrains.annotations.Contract;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;

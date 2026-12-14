@@ -41,6 +41,7 @@ public final class GUIConsoleHandler extends Handler {
 
     @Override
     public void flush() {
+        panel.clear();
     }
 
     @Override
